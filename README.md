@@ -51,8 +51,6 @@ The uploaded EVE-NG diagram contains:
 
 The interface mapping above is read from the uploaded diagram. Confirm it with `show cdp neighbors` / `show ip interface brief` in EVE-NG before applying configurations.
 
-## IP addressing plan
-
 ## Router-to-router links
 
 | Network | Router/interface | Address |
@@ -107,7 +105,7 @@ The original project notes specify DHCP pools for `10.1.1.0/24` and `20.1.1.0/24
 
 All four routers participate in **Area 0**. The process IDs (100, 200, 300, and 400) are locally significant; they do not need to match. Each router uses its loopback address as its OSPF router ID. LAN-facing interfaces should be passive while still advertising their connected networks.
 
-## Verification checklist
+
 
 ## Verification and testing
 
@@ -115,6 +113,7 @@ Screenshots of the configuration and verification outputs are included in the re
 
 The following commands were used to verify network operation:
 
+```bash
 show ip interface brief
 show ip ospf neighbor
 show ip route ospf
@@ -122,10 +121,11 @@ show ip protocols
 show ip dhcp binding
 show ip ssh
 show crypto key mypubkey rsa
+```
 
 Connectivity was tested between VPCS clients across different LAN networks. DHCP address assignment, OSPF neighbor relationships, routing information, and SSH access were also verified.
 
-## Repository layout
+
 
 ## Repository layout
 
