@@ -108,9 +108,12 @@ All four routers participate in **Area 0**. The process IDs (100, 200, 300, and 
 
 ## Verification checklist
 
-Save your real command output or screenshots in the matching `verification/` folder. The folders are intentionally empty until you add evidence from your own EVE-NG lab.
+## Verification and testing
 
-```text
+Screenshots of the configuration and verification outputs are included in the repository as evidence of the lab implementation.
+
+The following commands were used to verify network operation:
+
 show ip interface brief
 show ip ospf neighbor
 show ip route ospf
@@ -118,9 +121,8 @@ show ip protocols
 show ip dhcp binding
 show ip ssh
 show crypto key mypubkey rsa
-```
 
-From the VPCS clients, verify DHCP assignment and test connectivity with `show ip`, `ping`, and `trace` (VPCS command syntax may differ from Windows `ipconfig` / `tracert`). Test reachability between client subnets and to `30.1.1.2`. Confirm SSH access works and Telnet is not accepted on the configured VTY lines.
+Connectivity was tested between VPCS clients across different LAN networks. DHCP address assignment, OSPF neighbor relationships, routing information, and SSH access were also verified.
 
 ## Repository layout
 
