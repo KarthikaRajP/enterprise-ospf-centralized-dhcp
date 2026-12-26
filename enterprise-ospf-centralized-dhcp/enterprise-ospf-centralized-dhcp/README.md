@@ -51,7 +51,7 @@ The uploaded EVE-NG diagram contains:
 
 The interface mapping above is read from the uploaded diagram. Confirm it with `show cdp neighbors` / `show ip interface brief` in EVE-NG before applying configurations.
 
-### Router-to-router links
+## Router-to-router links
 
 | Network | Router/interface | Address |
 |---|---|---|
@@ -104,10 +104,6 @@ The original project notes specify DHCP pools for `10.1.1.0/24` and `20.1.1.0/24
 ## OSPF design
 
 All four routers participate in **Area 0**. The process IDs (100, 200, 300, and 400) are locally significant; they do not need to match. Each router uses its loopback address as its OSPF router ID. LAN-facing interfaces should be passive while still advertising their connected networks.
-
-
-
-## Verification and testing
 
 ## Verification and testing
 
