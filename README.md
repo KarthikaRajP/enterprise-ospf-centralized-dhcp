@@ -35,7 +35,7 @@ The uploaded EVE-NG diagram contains:
 - One vIOS node shown on the server-side LAN (intended DHCP-server node)
 - Six point-to-point router links forming a full mesh
 
-### Interface and link map from the uploaded diagram
+## Interface and link map from the uploaded diagram
 
 | Link | Interfaces shown | IPv4 network |
 |---|---|---|
@@ -53,7 +53,7 @@ The interface mapping above is read from the uploaded diagram. Confirm it with `
 
 ## IP addressing plan
 
-### Router-to-router links
+## Router-to-router links
 
 | Network | Router/interface | Address |
 |---|---|---|
@@ -70,7 +70,7 @@ The interface mapping above is read from the uploaded diagram. Confirm it with `
 | 34.1.1.0/30 | R3 Gi0/1 | 34.1.1.1/30 |
 |  | R4 Gi0/2 | 34.1.1.2/30 |
 
-### LANs and loopbacks
+## LANs and loopbacks
 
 | Device | Interface | Address | Purpose |
 |---|---|---|---|
