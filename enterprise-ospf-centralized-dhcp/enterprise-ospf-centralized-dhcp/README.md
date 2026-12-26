@@ -1,4 +1,4 @@
-# Enterprise Multi-Router OSPF Network with Centralized DHCP and SSH
+# Enterprise Network Design and Implementation Using OSPF and Centralized DHCP
 
 A Cisco IOS networking lab built in **EVE-NG** to practise dynamic routing, centralized IP address assignment, DHCP relay, and secure device management.
 
