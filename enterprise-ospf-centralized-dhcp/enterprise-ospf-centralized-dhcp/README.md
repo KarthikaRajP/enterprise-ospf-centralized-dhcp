@@ -125,20 +125,22 @@ show crypto key mypubkey rsa
 Connectivity was tested between VPCS clients across different LAN networks. DHCP address assignment, OSPF neighbor relationships, routing information, and SSH access were also verified.
 
 ## Repository layout
-
-```text
 enterprise-ospf-centralized-dhcp/
-├── README.md
+├── configurations/
+│   ├── DHCP-SERVER.txt
+│   ├── R1.txt
+│   ├── R2.txt
+│   ├── R3.txt
+│   └── R4.txt
 ├── topology/
 │   └── enterprise-topology.png
-├── configurations/
-    ├── R1.txt
-    ├── R2.txt
-    ├── R3.txt
-    ├── R4.txt
-    └── DHCP-SERVER.txt
-
-```
+├── verification/
+│   ├── connectivity-tests/
+│   ├── dhcp-leases/
+│   ├── ospf-neighbors/
+│   ├── routing-tables/
+│   └── README.md
+└── README.md
 
 ## Troubleshooting notes
 
