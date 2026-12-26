@@ -2,7 +2,7 @@
 
 A Cisco IOS networking lab built in **EVE-NG** to practise dynamic routing, centralized IP address assignment, DHCP relay, and secure device management.
 
-> **Repository accuracy note:** The topology image uploaded for this repository shows the lab layout and interface labels. The accompanying project document contains the addressing plan, requirements, and example command snippets, but it does not contain complete running configurations or captured verification outputs. Configuration files in `configurations/` are therefore **reconstructed starter templates based on those materials**, not verified exports from the devices. Replace or update them with your actual running configurations before presenting them as the exact commands you executed.
+> **Repository accuracy note:** This repository includes the EVE-NG topology, router configuration files, and screenshots of configuration and verification outputs captured during the lab implementation. The configurations demonstrate the OSPF Area 0 setup, centralized DHCP configuration, DHCP relay, SSH-based device management, and network connectivity testing. The screenshots provide practical evidence of the implemented configurations and their verification in the lab environment.
 
 ## Project objectives
 
