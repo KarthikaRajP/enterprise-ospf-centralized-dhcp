@@ -127,6 +127,9 @@ Connectivity was tested between VPCS clients across different LAN networks. DHCP
 
 ## Repository layout
 
+## Repository layout
+
+```text
 enterprise-ospf-centralized-dhcp/
 ├── configurations/
 │   ├── DHCP-SERVER.txt
@@ -143,6 +146,7 @@ enterprise-ospf-centralized-dhcp/
 │   ├── routing-tables/
 │   └── README.md
 └── README.md
+```
 
 ## Troubleshooting notes
 
